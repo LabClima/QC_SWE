@@ -39,7 +39,7 @@ exact names:
   `StDev`                             Standard deviation of SWE.
 
   `MaxErr`                            Maximum error of SWE.
-  -----------------------------------------------------------------------
+
 
 The function uses `SWE`, `HS_AWS`, and either `StDev` or `MaxErr`
 depending on the selected `err_type`. `Nr` is part of the documented
@@ -79,7 +79,7 @@ QCseries = QCswe(TT, min_SWE, max_SWE, min_rho, max_rho, max_freshrho, err_type)
                                       Any other value selects
                                       calculations based on SWE without
                                       an uncertainty range.
-  -----------------------------------------------------------------------
+  
 
 ### Thresholds used for CRITSWE
 
